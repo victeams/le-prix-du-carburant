@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-02T01:19:00Z",
+  "last_updated": "2026-12-04T15:09:03Z",
   "fuels": {
-    "gazole": 2.019,
+    "gazole": 2.013,
     "sp95_e10": 1.899,
     "sp98": 1.99,
     "e85": 0.869,
-    "gpl": 1.075
+    "gpl": 1.07
   },
   "source": "data.economie.gouv.fr — prix médians des observations disponibles",
   "status": "available"
